@@ -1,0 +1,266 @@
+==========================================================
+   FARMER ADVISORY — ENGLISH
+==========================================================
+District    : THANJAVUR
+Season      : Kharif
+Risk Level  : LOW — Good rainfall supports crop
+
+RECOMMENDED CROP:
+  RICE
+
+EXPECTED HARVEST:
+  2.84 tonnes per hectare
+  2840 kg per hectare
+  37 bags (75kg each)
+
+WHY THIS CROP — AI ANALYSIS:
+  Rainfall contributed 86.3% towards this choice
+  Humidity contributed 10.0% towards this choice
+  Potassium contributed 3.8% towards this choice
+
+FERTILIZER TO APPLY:
+  Urea Nitrogen: 40 to 50 kg
+  SSP Phosphorus: 20 to 30 kg
+  MOP Potassium: 15 to 20 kg
+
+BEST TIME TO SOW:
+  Kharif: June to July
+
+KEY FARMING TIPS:
+  - Maintain 2-5 cm water level during vegetative stage
+  - Drain field 10 days before harvest
+  - Use certified seeds from TNAU
+
+==========================================================
+   விவசாயி ஆலோசனை — தமிழ்
+==========================================================
+மாவட்டம்    : THANJAVUR
+பருவகாலம்  : காரிஃப் பருவம்
+அபாய நிலை  : குறைவான அபாயம்
+
+பரிந்துரைக்கப்பட்ட பயிர்:
+  நெல் (RICE)
+
+எதிர்பார்க்கப்படும் விளைச்சல்:
+  2.84 டன் / ஹெக்டேர்
+  2840 கிலோ / ஹெக்டேர்
+  சுமார் 37 மூட்டைகள் (75 கிலோ வீதம்)
+
+ஏன் இந்த பயிர் பரிந்துரைக்கப்படுகிறது:
+  மழையளவு 86.3% பங்களிப்பு — இந்த பயிருக்கு ஏற்றது
+  ஈரப்பதம் 10.0% பங்களிப்பு — இந்த பயிருக்கு ஏற்றது
+  பொட்டாசியம் 3.8% பங்களிப்பு — இந்த பயிருக்கு ஏற்றது
+
+போட வேண்டிய உரம்:
+  யூரியா நைட்ரஜன்: 40 to 50 kg
+  SSP உரம் பாஸ்பரஸ்: 20 to 30 kg
+  MOP உரம் பொட்டாசியம்: 15 to 20 kg
+
+விதைக்க சரியான நேரம்:
+  Kharif: June to July
+
+==========================================================
+   TECHNICAL SUMMARY — FOR GUIDE
+==========================================================
+Model 1 : XGBoost Classifier
+  Crop     : RICE
+  Accuracy : 98.64%
+  Samples  : 440 test samples
+
+Model 2 : Attention-LSTM Regressor
+  Yield    : 2.84 t/ha
+  R2 Score : 0.9259
+  Sequence : 5-year window
+
+Model 3 : SHAP Explainability
+  Rainfall    : +4.58 (86.3% contribution)
+  Humidity    : +0.53 (10.0% contribution)
+  Potassium   : +0.20 (3.8% contribution)
+
+Model 4 : Hybrid RAG Advisory
+  Method  : BM25 + FAISS + RRF
+  Source  : rice.txt + general_tamil_nadu.txt
+
+Data Layer : Zero Input System
+  Soil    : TN Soil Health Cards
+  Weather : Open-Meteo API (Live)
+  Input   : District + Season only
+==========================================================
+
+==========================================================
+   FARMER ADVISORY — ENGLISH
+==========================================================
+District    : COIMBATORE
+Season      : Whole Year
+Risk Level  : MEDIUM — Moderate conditions
+
+RECOMMENDED CROP:
+  COTTON
+
+EXPECTED HARVEST:
+  1.92 tonnes per hectare
+  1920 kg per hectare
+  25 bags (75kg each)
+
+WHY THIS CROP — AI ANALYSIS:
+  Humidity contributed 54.3% towards this choice
+  Rainfall contributed 30.6% towards this choice
+  Nitrogen had minor negative effect (15.1%)
+
+FERTILIZER TO APPLY:
+  Urea Nitrogen: 30 to 40 kg
+  SSP Phosphorus: 20 to 25 kg
+  MOP Potassium: 25 to 35 kg
+
+BEST TIME TO SOW:
+  
+
+KEY FARMING TIPS:
+  - Avoid waterlogging at any stage
+  - Use Bt cotton varieties for pest resistance
+  - Irrigation critical at squaring and boll formation
+
+==========================================================
+   விவசாயி ஆலோசனை — தமிழ்
+==========================================================
+மாவட்டம்    : COIMBATORE
+பருவகாலம்  : ஆண்டு முழுவதும்
+அபாய நிலை  : மிதமான அபாயம்
+
+பரிந்துரைக்கப்பட்ட பயிர்:
+  பருத்தி (COTTON)
+
+எதிர்பார்க்கப்படும் விளைச்சல்:
+  1.92 டன் / ஹெக்டேர்
+  1920 கிலோ / ஹெக்டேர்
+  சுமார் 25 மூட்டைகள் (75 கிலோ வீதம்)
+
+ஏன் இந்த பயிர் பரிந்துரைக்கப்படுகிறது:
+  ஈரப்பதம் 54.3% பங்களிப்பு — இந்த பயிருக்கு ஏற்றது
+  மழையளவு 30.6% பங்களிப்பு — இந்த பயிருக்கு ஏற்றது
+  நைட்ரஜன் சிறிய எதிர்மறை தாக்கம் (15.1%)
+
+போட வேண்டிய உரம்:
+  யூரியா நைட்ரஜன்: 30 to 40 kg
+  SSP உரம் பாஸ்பரஸ்: 20 to 25 kg
+  MOP உரம் பொட்டாசியம்: 25 to 35 kg
+
+விதைக்க சரியான நேரம்:
+  
+
+==========================================================
+   TECHNICAL SUMMARY — FOR GUIDE
+==========================================================
+Model 1 : XGBoost Classifier
+  Crop     : COTTON
+  Accuracy : 98.64%
+  Samples  : 440 test samples
+
+Model 2 : Attention-LSTM Regressor
+  Yield    : 1.92 t/ha
+  R2 Score : 0.9259
+  Sequence : 5-year window
+
+Model 3 : SHAP Explainability
+  Humidity    : +2.38 (54.3% contribution)
+  Rainfall    : +1.34 (30.6% contribution)
+  Nitrogen    : -0.66 (15.1% contribution)
+
+Model 4 : Hybrid RAG Advisory
+  Method  : BM25 + FAISS + RRF
+  Source  : cotton.txt + general_tamil_nadu.txt
+
+Data Layer : Zero Input System
+  Soil    : TN Soil Health Cards
+  Weather : Open-Meteo API (Live)
+  Input   : District + Season only
+==========================================================
+
+==========================================================
+   FARMER ADVISORY — ENGLISH
+==========================================================
+District    : THE NILGIRIS
+Season      : Rabi
+Risk Level  : MEDIUM — Moderate conditions
+
+RECOMMENDED CROP:
+  COFFEE
+
+EXPECTED HARVEST:
+  1.15 tonnes per hectare
+  1150 kg per hectare
+  15 bags (75kg each)
+
+WHY THIS CROP — AI ANALYSIS:
+  Humidity contributed 46.1% towards this choice
+  Temperature contributed 36.2% towards this choice
+  Rainfall contributed 17.7% towards this choice
+
+FERTILIZER TO APPLY:
+  Urea Nitrogen: 35 to 45 kg
+  SSP Phosphorus: 15 to 20 kg
+  MOP Potassium: 15 to 20 kg
+
+BEST TIME TO SOW:
+  Plant seedlings in June to July
+
+KEY FARMING TIPS:
+  - Maintain shade with silver oak trees
+  - Mulching essential to retain soil moisture
+  - Avoid frost exposure in December to January
+
+==========================================================
+   விவசாயி ஆலோசனை — தமிழ்
+==========================================================
+மாவட்டம்    : THE NILGIRIS
+பருவகாலம்  : ரபி பருவம்
+அபாய நிலை  : மிதமான அபாயம்
+
+பரிந்துரைக்கப்பட்ட பயிர்:
+  காபி (COFFEE)
+
+எதிர்பார்க்கப்படும் விளைச்சல்:
+  1.15 டன் / ஹெக்டேர்
+  1150 கிலோ / ஹெக்டேர்
+  சுமார் 15 மூட்டைகள் (75 கிலோ வீதம்)
+
+ஏன் இந்த பயிர் பரிந்துரைக்கப்படுகிறது:
+  ஈரப்பதம் 46.1% பங்களிப்பு — இந்த பயிருக்கு ஏற்றது
+  வெப்பநிலை 36.2% பங்களிப்பு — இந்த பயிருக்கு ஏற்றது
+  மழையளவு 17.7% பங்களிப்பு — இந்த பயிருக்கு ஏற்றது
+
+போட வேண்டிய உரம்:
+  யூரியா நைட்ரஜன்: 35 to 45 kg
+  SSP உரம் பாஸ்பரஸ்: 15 to 20 kg
+  MOP உரம் பொட்டாசியம்: 15 to 20 kg
+
+விதைக்க சரியான நேரம்:
+  Plant seedlings in June to July
+
+==========================================================
+   TECHNICAL SUMMARY — FOR GUIDE
+==========================================================
+Model 1 : XGBoost Classifier
+  Crop     : COFFEE
+  Accuracy : 98.64%
+  Samples  : 440 test samples
+
+Model 2 : Attention-LSTM Regressor
+  Yield    : 1.15 t/ha
+  R2 Score : 0.9259
+  Sequence : 5-year window
+
+Model 3 : SHAP Explainability
+  Humidity    : +3.12 (46.1% contribution)
+  Temperature : +2.45 (36.2% contribution)
+  Rainfall    : +1.20 (17.7% contribution)
+
+Model 4 : Hybrid RAG Advisory
+  Method  : BM25 + FAISS + RRF
+  Source  : coffee.txt + general_tamil_nadu.txt
+
+Data Layer : Zero Input System
+  Soil    : TN Soil Health Cards
+  Weather : Open-Meteo API (Live)
+  Input   : District + Season only
+==========================================================
