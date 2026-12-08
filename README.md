@@ -60,10 +60,9 @@ AGRO-TAMIZHNET adds both the *reason* (SHAP) and the *map* (district history).
 
 **Explainability.** Global SHAP importance ranks humidity (0.95) and rainfall (0.94) highest, followed by phosphorus (0.76), nitrogen, potassium, temperature and pH.
 
-<p align="center">
-  <img src="results/shap_summary.png" width="48%" alt="Global SHAP feature importance"/>
-  <img src="results/confusion_matrix.png" width="48%" alt="Confusion matrix on the held-out test set"/>
-</p>
+| Global SHAP feature importance | Confusion matrix (held-out test set) |
+|:---:|:---:|
+| <img src="results/shap_global_importance.png" width="420" alt="Global SHAP feature importance"/> | <img src="results/confusion_matrix.png" width="420" alt="Confusion matrix on the held-out test set"/> |
 
 **District evidence: Tirunelveli case study**
 
