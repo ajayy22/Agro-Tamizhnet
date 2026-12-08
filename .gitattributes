@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Count notebooks as documentation so GitHub shows the repo language as Python
+*.ipynb linguist-documentation
